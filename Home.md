@@ -127,4 +127,4 @@ echo pagination($query = "SELECT * FROM log", $con = $con, $rows = 20);
 ```
 
 # Support
-##### If you need help with Pagipy please feel free to message on Twitter [@alnusif2003](https://twitter.com/alnusif2003).
+##### If you need help with Pagipy please feel free to message on X [@mjnalnusif](https://x.com/mjnalnusif).
